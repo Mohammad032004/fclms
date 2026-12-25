@@ -160,7 +160,7 @@ export function Sidebar({ role, mobileOpen, onCloseMobile }: SidebarProps) {
             </div>
             <div>
               <p className="text-sm font-semibold text-[#0F172A] leading-tight">
-                Future Clay Labs
+                Future Clay Lab
               </p>
               <p className="text-[11px] text-slate-500">FCLMS ERP</p>
             </div>
@@ -179,7 +179,7 @@ export function Sidebar({ role, mobileOpen, onCloseMobile }: SidebarProps) {
         </nav>
 
         <div className="p-4 border-t border-slate-200 text-xs text-slate-400">
-          Future Clay Labs • v1.0
+          Future Clay Lab • v1.0
         </div>
       </aside>
     </>
